@@ -1,0 +1,36 @@
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #f7f2e9; color: #302820; font-family: Arial, sans-serif; line-height: 1.75; }
+header { display: flex; justify-content: space-between; align-items: center; padding: 18px 7%; background: #302820; color: #fff5e7; gap: 15px; }
+a { color: inherit; text-decoration: none; }
+.marca { font-family: Georgia, serif; font-size: 22px; }
+nav { display: flex; gap: 8px; flex-wrap: wrap; }
+nav a { padding: 7px 14px; border-radius: 20px; }
+nav a:hover { background: #58483b; }
+.portada { display: flex; align-items: stretch; background: #eae0d0; }
+.presentacion { width: 46%; padding: 65px 6%; align-self: center; }
+.portada img { width: 54%; object-fit: cover; min-height: 480px; }
+.etiqueta { font-size: 12px; letter-spacing: 3px; font-weight: bold; color: #885c40; }
+h1,h2 { font-family: Georgia, serif; font-weight: normal; line-height: 1.15; }
+h1 { font-size: 64px; margin: 20px 0; }
+h2 { font-size: 38px; margin: 12px 0 24px; }
+.boton { display: inline-block; background: #654833; color: white; padding: 11px 22px; border-radius: 4px; margin-top: 12px; }
+.boton:hover { background: #493222; }
+article { max-width: 820px; margin: auto; padding: 65px 24px 35px; }
+article p { font-size: 17px; }
+article .etiqueta { font-size: 12px; margin-top: 35px; }
+.entrada { font-size: 21px; font-family: Georgia, serif; }
+figure { margin: 30px 0; }
+img { display: block; max-width: 100%; }
+figure img { width: 100%; }
+figcaption { color: #77695b; font-size: 13px; margin-top: 8px; font-style: italic; }
+.relato { display: flex; align-items: center; gap: 30px; }
+.relato img { width: 43%; }
+.relato div { flex: 1; }
+.galeria { max-width: 1100px; margin: auto; padding: 30px 24px 60px; }
+.fotos { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+.fotos figure { margin: 0; }
+.fotos img { aspect-ratio: 3 / 2; object-fit: cover; }
+.cierre { text-align: center; padding: 55px 24px; background: #eae0d0; }
+footer { text-align: center; background: #302820; color: #f7f2e9; padding: 25px; font-size: 13px; }
+@media (max-width: 700px) { header { flex-direction: column; } .portada, .relato { flex-direction: column; } .presentacion, .portada img, .relato img { width: 100%; } .presentacion { padding: 40px 24px; } .portada img { min-height: 0; } h1 { font-size: 48px; } h2 { font-size: 30px; } .fotos { grid-template-columns: 1fr; } article { padding-top: 30px; } }
